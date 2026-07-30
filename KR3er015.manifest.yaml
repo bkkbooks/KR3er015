@@ -17,7 +17,7 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3er015_000.yaml, hash: 'sha256:3b64e251aceeef9cb1b178cd819e477d73c653b4a0084c248ef058bf0e0faf79'}
+  - {seq: 0, filename: KR3er015_000.yaml, hash: 'sha256:5b919c4a3a1560ebff6e21c2ef5d9ed6e6dd1642dfdeab62d981edeff923e3f1'}
   - {seq: 1, filename: KR3er015_001.yaml, hash: 'sha256:c49b57b20b76661c1b7aa13b8ba508a3555293cf19de761d53ba04cb207ce75c'}
   - {seq: 2, filename: KR3er015_002.yaml, hash: 'sha256:dd201a8c9978349b47ad3c0ab69ecbb71c3b764b1a0f63223125a55ff7f6495b'}
   - {seq: 3, filename: KR3er015_003.yaml, hash: 'sha256:105fb9ea500c4a9e7c9df395fc896afa41c8952757ff1c162f01c9729e430877'}
@@ -27,7 +27,7 @@ assets:
   - {seq: 7, filename: KR3er015_007.yaml, hash: 'sha256:9b0c992f50c7af5a37e8f1af5e7fbf34c567a6ede9cf0f53a92b3205c1ab179a'}
   - {seq: 8, filename: KR3er015_008.yaml, hash: 'sha256:e0a96892903819efe10bd99dc9682f1ab6519e3a98d00407587b3958f9918165'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3er015_000.markers.yaml, hash: 'sha256:bde47d31c9fe5fcf8091f7758394d588c6f7a7525d9c258a374a16c1ac0a90f0'}
+  - {seq: 0, role: markers, filename: assets/KR3er015_000.markers.yaml, hash: 'sha256:6e612da451bb46a5e1519fd6943fbfe95ddbcfde2efb003509a5a5646cc83b2e'}
   - {seq: 1, role: markers, filename: assets/KR3er015_001.markers.yaml, hash: 'sha256:54efbe703f705da1a0ff07a88a68c34a4d08b7c54ca9b8237e27357ad679e8c8'}
   - {seq: 2, role: markers, filename: assets/KR3er015_002.markers.yaml, hash: 'sha256:3305dbbff2e49f4cc103a26b22ffe633447cb3a3dd7874a6d2f511f7c881c7a9'}
   - {seq: 3, role: markers, filename: assets/KR3er015_003.markers.yaml, hash: 'sha256:8b81ab4d311db397dd12b4ebd8604c72771db3c959375997eab366b83244bc38'}
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3er015_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 490
   label: 徐序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3er015_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 490
     - 1251
   label: 自序
@@ -62,8 +62,8 @@ table_of_contents:
     marker_id: KR3er015_jc_000-d4.h1s1
     span:
     - body
-    - 0
-    - 628
+    - 1251
+    - 1879
   label: 凡例
   type: section
   level: 1
@@ -1047,7 +1047,7 @@ table_of_contents:
   label: 脫肛
   type: section
   level: 3
-hash: sha256:15991fd0ea6e7007ddb18180e41bd8a07e3f2f7c0cb1d8e1df881ab097e9493e
+hash: sha256:1db44fc8c491d7deac4e329ceb22577b800af98c4ecbc2dcc7534ab4996c612f
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
